@@ -47,10 +47,10 @@ Currently building healthcare workflow software at **CitiusTech**, serving **50+
 
 <div align="center">
 
-![Contribution overview](./profile-summary-card-output/github_dark/0-profile-details.svg)
+![Contribution overview](./0-profile-details.svg)
 
-![Asif's GitHub stats](./profile-summary-card-output/github_dark/3-stats.svg)
-![Top languages](./profile-summary-card-output/github_dark/1-repos-per-language.svg)
+![Asif's GitHub stats](./3-stats.svg)
+![Top languages](./1-repos-per-language.svg)
 
 </div>
 
