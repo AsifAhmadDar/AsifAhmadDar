@@ -1,10 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200"><style>
-@keyframes gpsc-fade{from{opacity:0}to{opacity:1}}
-@keyframes gpsc-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-@keyframes gpsc-grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-@keyframes gpsc-pop{from{opacity:0;transform:scale(.55)}to{opacity:1;transform:scale(1)}}
-@keyframes gpsc-wipe{from{transform:translateX(calc(-1 * var(--gpsc-w,420px)))}to{transform:translateX(0)}}
-@keyframes gpsc-tint{from{filter:sepia(.7) saturate(4) hue-rotate(-70deg)}to{filter:sepia(0) saturate(1) hue-rotate(0)}}
-@keyframes gpsc-rgb{0%{filter:hue-rotate(0deg) saturate(1)}50%{filter:hue-rotate(180deg) saturate(1.7)}100%{filter:hue-rotate(360deg) saturate(1)}}.gpsc-item,.gpsc-chart,.arc,rect.bar{animation:gpsc-fade 2s ease both}@media (prefers-reduced-motion:reduce){.gpsc-root,.gpsc-root *,.gpsc-item,.gpsc-chart,rect.bar,.arc,.gpsc-reveal{animation:none!important}}</style><style>* {
-          font-family: 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif
-        }</style><g class="gpsc-root"><rect x="1" y="1" rx="5" ry="5" height="99%" width="99.41176470588235%" stroke="#2e343b" stroke-width="1" fill="#0d1117" stroke-opacity="1"></rect><text x="30" y="40" class="gpsc-item" style="--gpsc-i: 0; font-size: 22px; fill: #0366d6;">Top Languages by Repo</text><g transform="translate(0,40)"><g transform="translate(40,0)"><rect y="18" width="14" height="14" class="gpsc-item" style="--gpsc-i: 0; stroke-width: 1px;" fill="#3178c6" stroke="#0d1117"></rect><rect y="43.2" width="14" height="14" class="gpsc-item" style="--gpsc-i: 1; stroke-width: 1px;" fill="#c6538c" stroke="#0d1117"></rect><rect y="68.4" width="14" height="14" class="gpsc-item" style="--gpsc-i: 2; stroke-width: 1px;" fill="#e34c26" stroke="#0d1117"></rect><rect y="93.60000000000002" width="14" height="14" class="gpsc-item" style="--gpsc-i: 3; stroke-width: 1px;" fill="#f1e05a" stroke="#0d1117"></rect><rect y="118.80000000000001" width="14" height="14" class="gpsc-item" style="--gpsc-i: 4; stroke-width: 1px;" fill="#663399" stroke="#0d1117"></rect><text x="16.8" y="30" class="gpsc-item" style="--gpsc-i: 0; fill: #77909c; font-size: 14px;">TypeScript</text><text x="16.8" y="55.2" class="gpsc-item" style="--gpsc-i: 1; fill: #77909c; font-size: 14px;">SCSS</text><text x="16.8" y="80.4" class="gpsc-item" style="--gpsc-i: 2; fill: #77909c; font-size: 14px;">HTML</text><text x="16.8" y="105.60000000000002" class="gpsc-item" style="--gpsc-i: 3; fill: #77909c; font-size: 14px;">JavaScript</text><text x="16.8" y="130.8" class="gpsc-item" style="--gpsc-i: 4; fill: #77909c; font-size: 14px;">CSS</text></g><g transform="translate( 230, 80 )"><g class="arc" style="--gpsc-i: 0;"><path d="M3.67394039744206e-15,-60A60,60,0,0,1,12.47470144906558,58.688856044028334L7.2769091786215885,34.23516602568319A35,35,0,0,0,2.1431318985078682e-15,-35Z" style="fill: #3178c6; stroke-width: 2px;" stroke="#0d1117"></path></g><g class="arc" style="--gpsc-i: 1;"><path d="M12.47470144906558,58.688856044028334A60,60,0,0,1,-57.06339097770921,18.54101966249685L-33.28697807033037,10.815594803123163A35,35,0,0,0,7.2769091786215885,34.23516602568319Z" style="fill: #c6538c; stroke-width: 2px;" stroke="#0d1117"></path></g><g class="arc" style="--gpsc-i: 2;"><path d="M-57.06339097770921,18.54101966249685A60,60,0,0,1,-44.58868952864367,-40.14783638153148L-26.010068891708805,-23.419571222560027A35,35,0,0,0,-33.28697807033037,10.815594803123163Z" style="fill: #e34c26; stroke-width: 2px;" stroke="#0d1117"></path></g><g class="arc" style="--gpsc-i: 3;"><path d="M-44.58868952864367,-40.14783638153148A60,60,0,0,1,-24.404198584548055,-54.81272745855603L-14.235782507653033,-31.97409101749102A35,35,0,0,0,-26.010068891708805,-23.419571222560027Z" style="fill: #f1e05a; stroke-width: 2px;" stroke="#0d1117"></path></g><g class="arc" style="--gpsc-i: 4;"><path d="M-24.404198584548055,-54.81272745855603A60,60,0,0,1,-6.431252637433369e-14,-60L-3.7515640385027985e-14,-35A35,35,0,0,0,-14.235782507653033,-31.97409101749102Z" style="fill: #663399; stroke-width: 2px;" stroke="#0d1117"></path></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-labelledby="title description"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101820"/><stop offset="1" stop-color="#18242b"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d5e7e8" stroke-opacity=".055" stroke-width="1"/></pattern></defs>
+  <title id="title">Top repository languages and additional professional languages</title>
+  <desc id="description">Repository language chart for TypeScript, SCSS, HTML, JavaScript, and CSS, plus Java, SQL, and PowerShell used professionally.</desc>
+  <style>
+    * { font-family: "Segoe UI", Ubuntu, "Helvetica Neue", sans-serif; }
+    .fade { animation: fade-in 1.6s ease both; }
+    @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .fade { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="418" height="248" rx="8" fill="url(#bg)" stroke="#2e343b" stroke-width="1.5"/><rect x="1" y="1" width="418" height="248" rx="8" fill="url(#grid)" stroke="none" stroke-width="0"/><rect x="1" y="1" width="4" height="99%" rx="2" fill="url(#accent)"/>
+
+  <text x="26" y="36" fill="#e6edf3" font-size="18" font-weight="650">Top Languages by Repo</text>
+  <text x="26" y="57" fill="#77909c" font-size="10" letter-spacing="1.15">LANGUAGES DETECTED IN REPOSITORIES</text>
+
+  <g class="fade">
+    <rect x="30" y="72" width="12" height="12" rx="2" fill="#3178c6"/>
+    <text x="52" y="83" fill="#c9d1d9" font-size="13">TypeScript</text>
+
+    <rect x="30" y="94" width="12" height="12" rx="2" fill="#c6538c"/>
+    <text x="52" y="105" fill="#c9d1d9" font-size="13">SCSS</text>
+
+    <rect x="30" y="116" width="12" height="12" rx="2" fill="#e34c26"/>
+    <text x="52" y="127" fill="#c9d1d9" font-size="13">HTML</text>
+
+    <rect x="30" y="138" width="12" height="12" rx="2" fill="#f1e05a"/>
+    <text x="52" y="149" fill="#c9d1d9" font-size="13">JavaScript</text>
+
+    <rect x="30" y="160" width="12" height="12" rx="2" fill="#663399"/>
+    <text x="52" y="171" fill="#c9d1d9" font-size="13">CSS</text>
+
+    <g transform="translate(305 122)">
+      <g>
+        <path d="M0 -54 A54 54 0 0 1 11.23 52.82 L6.55 30.81 A31.5 31.5 0 0 0 0 -31.5 Z" fill="#3178c6" stroke="#0d1117" stroke-width="2"/>
+        <path d="M11.23 52.82 A54 54 0 0 1 -51.36 16.69 L-29.96 9.74 A31.5 31.5 0 0 0 6.55 30.81 Z" fill="#c6538c" stroke="#0d1117" stroke-width="2"/>
+        <path d="M-51.36 16.69 A54 54 0 0 1 -40.07 -36.13 L-23.37 -21.08 A31.5 31.5 0 0 0 -29.96 9.74 Z" fill="#e34c26" stroke="#0d1117" stroke-width="2"/>
+        <path d="M-40.07 -36.13 A54 54 0 0 1 -22.02 -49.33 L-12.84 -28.78 A31.5 31.5 0 0 0 -23.37 -21.08 Z" fill="#f1e05a" stroke="#0d1117" stroke-width="2"/>
+        <path d="M-22.02 -49.33 A54 54 0 0 1 0 -54 L0 -31.5 A31.5 31.5 0 0 0 -12.84 -28.78 Z" fill="#663399" stroke="#0d1117" stroke-width="2"/>
+      </g>
+      <circle r="23" fill="url(#bg)"/>
+      <circle r="20" fill="none" stroke="#26323b" stroke-width="1"/>
+    </g>
+  </g>
+
+  <path d="M24 190H396" stroke="#26323b"/>
+  <text x="26" y="208" fill="#5eead4" font-size="10" font-weight="700" letter-spacing="1.1">ALSO USED PROFESSIONALLY</text>
+
+  <g font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="26" y="218" width="78" height="22" rx="11" fill="#182c35" stroke="#31515b"/>
+    <circle cx="40" cy="229" r="4" fill="#ed8b00"/>
+    <text x="69" y="233" fill="#d4e3e8">Java</text>
+
+    <rect x="112" y="218" width="72" height="22" rx="11" fill="#182c35" stroke="#31515b"/>
+    <circle cx="127" cy="229" r="4" fill="#4479a1"/>
+    <text x="151" y="233" fill="#d4e3e8">SQL</text>
+
+    <rect x="192" y="218" width="112" height="22" rx="11" fill="#182c35" stroke="#31515b"/>
+    <circle cx="208" cy="229" r="4" fill="#5391fe"/>
+    <text x="255" y="233" fill="#d4e3e8">PowerShell</text>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title description">
+  <title id="title">Asif Dar's technology stack</title>
+  <desc id="description">Frontend, backend, cloud and data, and quality and delivery technologies used by Asif Dar.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101820"/><stop offset="1" stop-color="#18242b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d5e7e8" stroke-opacity=".045" stroke-width="1"/></pattern>
+  </defs>
+  <style>
+    * { font-family: "Segoe UI", Ubuntu, "Helvetica Neue", sans-serif; }
+    .chip { fill: #1b2c34; stroke: #344c56; stroke-width: 1; }
+    .label { fill: #d7e3e7; font-size: 13px; font-weight: 600; }
+    .category { fill: #eaf3f4; font-size: 16px; font-weight: 700; }
+    .sub { fill: #8ea4aa; font-size: 11px; }
+  </style>
+  <rect width="1200" height="500" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="500" rx="18" fill="url(#grid)"/>
+  <rect x="0" y="0" width="7" height="500" rx="3" fill="url(#accent)"/>
+
+  <text x="36" y="43" fill="#5eead4" font-size="11" font-weight="700" letter-spacing="2.4">ENGINEERING TOOLKIT</text>
+  <text x="36" y="80" fill="#f4f7f8" font-size="27" font-weight="700">Technologies I use</text>
+  <text x="1164" y="78" fill="#7e969c" font-size="12" text-anchor="end" letter-spacing="1.2">DESIGN · BUILD · SHIP</text>
+
+  <g>
+    <rect x="24" y="105" width="566" height="174" rx="14" fill="#101920" fill-opacity=".72" stroke="#293d46"/>
+    <text x="44" y="136" class="category">Frontend</text>
+    <text x="568" y="136" class="sub" text-anchor="end">Interfaces &amp; state</text>
+    <g>
+      <rect class="chip" x="44" y="151" width="92" height="30" rx="15"/><circle cx="60" cy="166" r="4" fill="#dd0031"/><text class="label" x="72" y="171">Angular</text>
+      <rect class="chip" x="144" y="151" width="112" height="30" rx="15"/><circle cx="160" cy="166" r="4" fill="#3178c6"/><text class="label" x="172" y="171">TypeScript</text>
+      <rect class="chip" x="264" y="151" width="116" height="30" rx="15"/><circle cx="280" cy="166" r="4" fill="#f1e05a"/><text class="label" x="292" y="171">JavaScript</text>
+      <rect class="chip" x="388" y="151" width="78" height="30" rx="15"/><circle cx="404" cy="166" r="4" fill="#b7178c"/><text class="label" x="416" y="171">RxJS</text>
+      <rect class="chip" x="474" y="151" width="80" height="30" rx="15"/><circle cx="490" cy="166" r="4" fill="#ba2bd2"/><text class="label" x="502" y="171">NgRx</text>
+      <rect class="chip" x="44" y="193" width="82" height="30" rx="15"/><circle cx="60" cy="208" r="4" fill="#e34f26"/><text class="label" x="72" y="213">HTML5</text>
+      <rect class="chip" x="134" y="193" width="82" height="30" rx="15"/><circle cx="150" cy="208" r="4" fill="#cc6699"/><text class="label" x="162" y="213">SCSS</text>
+      <rect class="chip" x="224" y="193" width="140" height="30" rx="15"/><circle cx="240" cy="208" r="4" fill="#5eead4"/><text class="label" x="252" y="213">Responsive UI</text>
+    </g>
+    <text x="44" y="255" class="sub">Angular · TypeScript · RxJS · NgRx</text>
+  </g>
+
+  <g>
+    <rect x="610" y="105" width="566" height="174" rx="14" fill="#101920" fill-opacity=".72" stroke="#293d46"/>
+    <text x="630" y="136" class="category">Backend &amp; messaging</text>
+    <text x="1154" y="136" class="sub" text-anchor="end">APIs &amp; services</text>
+    <g>
+      <rect class="chip" x="630" y="151" width="91" height="30" rx="15"/><circle cx="646" cy="166" r="4" fill="#339933"/><text class="label" x="658" y="171">Node.js</text>
+      <rect class="chip" x="729" y="151" width="91" height="30" rx="15"/><circle cx="745" cy="166" r="4" fill="#c9d1d9"/><text class="label" x="757" y="171">Express</text>
+      <rect class="chip" x="828" y="151" width="72" height="30" rx="15"/><circle cx="844" cy="166" r="4" fill="#ed8b00"/><text class="label" x="856" y="171">Java</text>
+      <rect class="chip" x="908" y="151" width="113" height="30" rx="15"/><circle cx="924" cy="166" r="4" fill="#6db33f"/><text class="label" x="936" y="171">Spring Boot</text>
+      <rect class="chip" x="1029" y="151" width="124" height="30" rx="15"/><circle cx="1045" cy="166" r="4" fill="#ff6600"/><text class="label" x="1057" y="171">RabbitMQ</text>
+      <rect class="chip" x="630" y="193" width="101" height="30" rx="15"/><circle cx="646" cy="208" r="4" fill="#38bdf8"/><text class="label" x="658" y="213">REST APIs</text>
+      <rect class="chip" x="739" y="193" width="133" height="30" rx="15"/><circle cx="755" cy="208" r="4" fill="#5eead4"/><text class="label" x="767" y="213">Microservices</text>
+    </g>
+    <text x="630" y="255" class="sub">Node.js · Express · Java · Spring Boot · RabbitMQ</text>
+  </g>
+
+  <g>
+    <rect x="24" y="297" width="566" height="174" rx="14" fill="#101920" fill-opacity=".72" stroke="#293d46"/>
+    <text x="44" y="328" class="category">Cloud &amp; data</text>
+    <text x="568" y="328" class="sub" text-anchor="end">Deployments &amp; storage</text>
+    <g>
+      <rect class="chip" x="44" y="343" width="72" height="30" rx="15"/><circle cx="60" cy="358" r="4" fill="#ff9900"/><text class="label" x="72" y="363">AWS</text>
+      <rect class="chip" x="124" y="343" width="88" height="30" rx="15"/><circle cx="140" cy="358" r="4" fill="#2496ed"/><text class="label" x="152" y="363">Docker</text>
+      <rect class="chip" x="220" y="343" width="80" height="30" rx="15"/><circle cx="236" cy="358" r="4" fill="#009639"/><text class="label" x="248" y="363">Nginx</text>
+      <rect class="chip" x="308" y="343" width="105" height="30" rx="15"/><circle cx="324" cy="358" r="4" fill="#47a248"/><text class="label" x="336" y="363">MongoDB</text>
+      <rect class="chip" x="421" y="343" width="79" height="30" rx="15"/><circle cx="437" cy="358" r="4" fill="#4479a1"/><text class="label" x="449" y="363">MySQL</text>
+      <rect class="chip" x="44" y="385" width="110" height="30" rx="15"/><circle cx="60" cy="400" r="4" fill="#cc2927"/><text class="label" x="72" y="405">SQL Server</text>
+      <rect class="chip" x="162" y="385" width="70" height="30" rx="15"/><circle cx="178" cy="400" r="4" fill="#4479a1"/><text class="label" x="190" y="405">SQL</text>
+      <rect class="chip" x="240" y="385" width="110" height="30" rx="15"/><circle cx="256" cy="400" r="4" fill="#38bdf8"/><text class="label" x="268" y="405">Azure Blob</text>
+      <rect class="chip" x="358" y="385" width="100" height="30" rx="15"/><circle cx="374" cy="400" r="4" fill="#5eead4"/><text class="label" x="386" y="405">Route 53</text>
+    </g>
+    <text x="44" y="457" class="sub">AWS · Docker · Nginx · MongoDB · MySQL · SQL Server</text>
+  </g>
+
+  <g>
+    <rect x="610" y="297" width="566" height="174" rx="14" fill="#101920" fill-opacity=".72" stroke="#293d46"/>
+    <text x="630" y="328" class="category">Quality &amp; delivery</text>
+    <text x="1154" y="328" class="sub" text-anchor="end">Test · automate · collaborate</text>
+    <g>
+      <rect class="chip" x="630" y="343" width="86" height="30" rx="15"/><circle cx="646" cy="358" r="4" fill="#8a4182"/><text class="label" x="658" y="363">Jasmine</text>
+      <rect class="chip" x="724" y="343" width="75" height="30" rx="15"/><circle cx="740" cy="358" r="4" fill="#ba2bd2"/><text class="label" x="752" y="363">Karma</text>
+      <rect class="chip" x="807" y="343" width="91" height="30" rx="15"/><circle cx="823" cy="358" r="4" fill="#43b02a"/><text class="label" x="835" y="363">Selenium</text>
+      <rect class="chip" x="906" y="343" width="76" height="30" rx="15"/><circle cx="922" cy="358" r="4" fill="#38bdf8"/><text class="label" x="934" y="363">CI/CD</text>
+      <rect class="chip" x="990" y="343" width="126" height="30" rx="15"/><circle cx="1006" cy="358" r="4" fill="#c9d1d9"/><text class="label" x="1018" y="363">Git &amp; GitHub</text>
+      <rect class="chip" x="630" y="385" width="145" height="30" rx="15"/><circle cx="646" cy="400" r="4" fill="#5eead4"/><text class="label" x="658" y="405">Copilot &amp; GenAI</text>
+      <rect class="chip" x="783" y="385" width="112" height="30" rx="15"/><circle cx="799" cy="400" r="4" fill="#38bdf8"/><text class="label" x="811" y="405">Jira &amp; Agile</text>
+      <rect class="chip" x="903" y="385" width="120" height="30" rx="15"/><circle cx="919" cy="400" r="4" fill="#5391fe"/><text class="label" x="931" y="405">PowerShell</text>
+      <rect class="chip" x="1031" y="385" width="72" height="30" rx="15"/><circle cx="1047" cy="400" r="4" fill="#f7df1e"/><text class="label" x="1059" y="405">Jest</text>
+    </g>
+    <text x="630" y="457" class="sub">Automated testing · CI/CD · Agile delivery · GenAI-assisted engineering</text>
+  </g>
+</svg>
