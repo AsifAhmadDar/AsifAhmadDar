@@ -47,10 +47,12 @@ Currently building healthcare workflow software at **CitiusTech**, serving **50+
 
 <div align="center">
 
-[![Asif's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AsifAhmadDar&theme=github_dark)](https://github.com/AsifAhmadDar)
-[![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AsifAhmadDar&theme=github_dark)](https://github.com/AsifAhmadDar)
+![Contribution overview](./profile-summary-card-output/github_dark/0-profile-details.svg)
 
-[![Contribution streak](https://streak-stats.demolab.com?user=AsifAhmadDar&theme=tokyonight&hide_border=true)](https://github.com/AsifAhmadDar)
+![Asif's GitHub stats](./profile-summary-card-output/github_dark/3-stats.svg)
+![Top languages](./profile-summary-card-output/github_dark/1-repos-per-language.svg)
+
+*Private activity is included in aggregate contribution and language stats. Private repository names and details stay hidden.*
 
 </div>
 
