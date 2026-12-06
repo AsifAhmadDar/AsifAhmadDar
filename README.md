@@ -2,7 +2,7 @@
 
 <img src="profile-banner.svg" alt="Asif Dar — Senior Software Engineer" width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iamasifdar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/AsifAhmadDar)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darasif.cse@gmail.com)
 [![Location](https://img.shields.io/badge/Bengaluru-India-111827?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -47,10 +47,10 @@ Currently building healthcare workflow software at **CitiusTech**, serving **50+
 
 <div align="center">
 
-[![Asif's GitHub stats](https://github-readme-stats.vercel.app/api?username=iamasifdar&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)](https://github.com/AsifAhmadDar)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iamasifdar&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/AsifAhmadDar)
+[![Asif's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AsifAhmadDar&theme=github_dark)](https://github.com/AsifAhmadDar)
+[![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AsifAhmadDar&theme=github_dark)](https://github.com/AsifAhmadDar)
 
-[![Contribution streak](https://streak-stats.demolab.com?user=iamasifdar&theme=tokyonight&hide_border=true)](https://github.com/AsifAhmadDar)
+[![Contribution streak](https://streak-stats.demolab.com?user=AsifAhmadDar&theme=tokyonight&hide_border=true)](https://github.com/AsifAhmadDar)
 
 </div>
 
