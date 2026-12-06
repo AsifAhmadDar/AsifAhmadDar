@@ -10,7 +10,7 @@
 
 ## About me 👋
 
-Senior Software Engineer with **5 years of experience** building full-stack applications and backend services. I work across Angular and TypeScript, Node.js, Java and Spring Boot, RabbitMQ, and AWS—taking features from architecture and implementation through testing and production rollout.
+Senior Software Engineer with **5 years of experience** building fullstack applications and backend services. I work across Angular and TypeScript, Node.js, Java and Spring Boot, RabbitMQ, and AWS—taking features from architecture and implementation through testing and production rollout.
 
 Currently building healthcare workflow software at **CitiusTech**, serving **50+ facilities** and processing **10,000+ reports daily**. I’ve led major framework migrations, improved performance by **35%**, and helped reduce testing cycles by **60%**. I care about reliable releases, maintainable systems, and helping teams ship with confidence.
 
